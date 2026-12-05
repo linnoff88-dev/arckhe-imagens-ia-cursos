@@ -10,10 +10,10 @@ Cursos abertos e gratuitos do ARCKHÉ AI. Cada conceito vem com a imagem que ele
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha: Prompting de Imagem — Pense como Diretor de Fotografia](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/283-prompting-de-imagem-pense-como-diretor-de-fotografia/)
-- [Ficha: Nano Banana Pro — Campanha de Marca Completa](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/284-nano-banana-pro-campanha-de-marca-completa/)
-- [Ficha: Olhar Treinado — Gosto Visual e Estéticas](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/285-olhar-treinado-gosto-visual-e-esteticas/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/aprender-inteligencia-artificial/)
+- [Ficha: Prompting de Imagem — Pense como Diretor de Fotografia](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/)
+- [Ficha: Nano Banana Pro — Campanha de Marca Completa](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/)
+- [Ficha: Olhar Treinado — Gosto Visual e Estéticas](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/)
 - [Todos os cursos](https://linnoff88-dev.github.io/arckhe-imagens-ia-cursos/cursos/)
 
 Publicação estática v1.1.1 (ver [CHANGELOG](CHANGELOG.md)). Apenas conteúdo autoral; nenhum vídeo, imagem ou apostila de terceiros. Pessoas e marcas nos exemplos são fictícias.
